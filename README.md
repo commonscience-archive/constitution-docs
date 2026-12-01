@@ -1,3 +1,5 @@
+> **Archived 2026-11-30.** A draft operating charter for Science Cloud Company (2025): governance, decision-making and a transparency ledger. Kept public for the record; it is not maintained. Live work is in [commonscience](https://github.com/commonscience).
+
 # Science Cloud Company, LLC — Operating Charter
 
 *A single, living governance instrument that integrates the company's purpose, operating agreement, ethics framework, and code of conduct. This Operating Charter functions as the legally controlling operating agreement for the Company.*
